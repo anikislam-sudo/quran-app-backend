@@ -1,0 +1,16 @@
+{
+  "name": "quran-backend",
+  "version": "1.0.0",
+  "description": "Quran API server built with Hono and Bun",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "hono": "^4.4.0",
+    "quran-json": "^3.1.2"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.0"
+  }
+}
